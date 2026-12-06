@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eleni Moschovaki – Portfolio</title>
+<meta name="description" content="Photography and digital painting by Eleni Moschovaki.">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet gallery wall that lets the work speak, warm and personal.
+   IDEA: an exhibition room lit red, the balloon installation is the entrance.
+   PICTURE: the balloon photo as the full-bleed entrance, the heart as her mark.
+   COLOUR and TYPE: white walls, near-black ink, balloon red accent, heart pink support. Instrument Serif + Inter.
+   LAYOUT: entrance band, sticky section nav, masonry walls per medium, about, footer. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121011);--ink:light-dark(#18141a,#f2eeee);--soft:light-dark(#6b6468,#a9a1a5);--line:light-dark(#ece7e8,#2a2426);--red:#d7001a;--pink:#df7c9b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.band{padding:clamp(36px,5vw,80px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;color:#fff;background:#7a0010 url(img/balloons.jpg) center/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,0,6,.05) 30%,rgba(40,0,6,.72))}
+.hero .wrap{position:relative;z-index:1;width:100%;padding:0 max(5vw,16px) clamp(32px,6vw,72px)}
+.mark{width:84px;height:84px;border-radius:50%;border:3px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.3);display:block;margin-bottom:18px}
+.hero h1{font-size:clamp(46px,9vw,112px)}
+.hero p{font-size:clamp(17px,2vw,21px);max-width:36em;margin:14px 0 0;opacity:.92}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <img class="mark" src="apple-touch-icon.png" alt="Heart illustration by Eleni" width="84" height="84">
+    <h1>Eleni Moschovaki</h1>
+    <p>Hello and welcome to my portfolio! This is a small selection of photos and digital art made by me that I have chosen to give you an insight into my style and skills. 
+      I hope you enjoy and feel free to contact me if you have any questions or want to get in touch :)</p>
+  </div>
+</header>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:center;padding:0 max(5vw,16px);min-height:56px}
+.nav b{font-family:"Instrument Serif",serif;font-weight:400;font-size:22px;margin-right:auto}
+.nav a{text-decoration:none;font-size:15px;padding:12px 0;color:var(--soft)}
+.nav a:hover,.nav a:focus-visible{color:var(--red)}
+</style>
+<nav class="nav" aria-label="Sections">
+  <div class="wrap"><b>Eleni (Lena) Moschovaki</b><a href="#painting">Digital painting</a><a href="#photography">Photography</a><!--<a href="#sculpture">Sculpture</a>--><a href="#about">About</a></div>
+</nav>
+
+<style>
+.sec h2{font-size:clamp(34px,5vw,52px)}
+.sec .lead{color:var(--soft);max-width:42em;margin:10px 0 28px}
+.wall{columns:3 300px;column-gap:20px}
+.wall figure{break-inside:avoid;margin:0 0 26px}
+.wall button{all:unset;cursor:zoom-in;display:block;border-radius:6px;overflow:hidden;background:var(--line)}
+.wall button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wall img{display:block;width:100%;height:auto;transition:transform .5s ease}
+.wall button:hover img{transform:scale(1.025)}
+.wall figcaption{margin-top:9px;font-size:15px}
+.wall figcaption span{display:block;color:var(--soft);font-size:14px}
+.sec+.sec{border-top:1px solid var(--line)}
+</style>
+<main>
+  <section class="band sec" id="painting"><div class="wrap">
+    <h2>Digital painting</h2>
+    <p class="lead">Still lifes, portraits and illustrations. All of the digital artworks were made using Procreate on my iPad.</p>
+    <div class="wall" id="w-paint"></div>
+  </div></section>
+
+  <section class="band sec" id="photography"><div class="wrap">
+    <h2>Photography</h2>
+    <p class="lead">Mostly street and portrait, drawn to scenes where the light has a colour of its own. Cameras used are Kodak Charmera, Sony CyberShot DSC-RX100 VII and iPhone 15.</p>
+    <div class="wall" id="w-photo"></div>
+  </div></section>
+
+<!--<style> 
+.soon{display:grid;place-items:center;text-align:center;min-height:220px;border:1.5px dashed var(--line);border-radius:10px;color:var(--soft);padding:24px}
+</style>
+  <section class="band sec" id="sculpture"><div class="wrap">
+    <h2>Sculpture</h2>
+    <p class="lead">Hand-built clay pieces.</p>
+    <div class="soon"><p>Photos of my clay work are on their way.</p></div>
+  </div></section>
+-->
+<style> 
+.about{background:#1b0d10;color:#f6eeee}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about h2{font-size:clamp(38px,5vw,52px)}
+.about p{margin:0 0 14px;max-width:38em}
+.about .mail{font-size:18px;color:var(--pink)}
+@media(max-width:700px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+  <section class="band about" id="about"><div class="wrap">
+    <h2>About</h2>
+    <div>
+      <p>I'm a master's student in theoretical physics at Stockholm University and an operator at MAX IV, Sweden's synchrotron light source in Lund.</p>
+      <p>Alongside photography I paint digitally, draw and sculpt in clay.</p>
+      <p>Contact: <a class="mail" href="mailto:moschovaki.lena@gmail.com">moschovaki.lena@gmail.com</a></p>
+    </div>
+  </div></section>
+</main>
+
+<style>
+footer{padding:22px max(5vw,16px);color:var(--soft);font-size:14px;text-align:center}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(12,8,10,.94);display:none;grid-template-rows:minmax(0,1fr) auto;padding:16px}
+.lb.on{display:grid}
+.lb img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;border-radius:4px}
+.lb p{color:#eee;text-align:center;margin:12px 0 4px}
+.lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font-size:24px;cursor:pointer}
+.lb button:focus-visible{outline:2px solid var(--pink)}
+.lb .x{top:14px;right:14px}.lb .pv{left:14px;top:50%}.lb .nx{right:14px;top:50%}
+</style>
+<footer>© Eleni Moschovaki. All work is my own.</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+  <button class="x" id="lb-x" aria-label="Close">×</button>
+  <button class="pv" id="lb-pv" aria-label="Previous">‹</button>
+  <button class="nx" id="lb-nx" aria-label="Next">›</button>
+</div>
+
+<script>
+{
+/* Edit titles and notes here. w/h keep the layout stable while images load. */
+const photo=[
+  ['cat-bokeh','Portrait in pink','Warm lamp light, shallow depth of field',1800,1200],
+  ['maxiv-foggy', 'Foggy morning after work', 'MaxIV building B'],
+  ['balloons','Red room','Light installation: white balloons turned red by the light',1800,1350],
+  ['fuji','Fujiyoshida','Mt Fuji at the end of the street, Japan',1350,1800],
+  ['hyllie','Hyllie station','Dusk light on the platform, Hyllie, Malmö',1792,960],
+  ['kaknas','Kaknästornet','Evening light, Stockholm',1800,1350],
+  ['crossing','Crossing','Traffic lights central Stockholm',828,1104],
+  ['penguin','Glide','Through the aquarium glass, London Zoo',1350,1800],
+  ['torii','Itsukushima','The floating torii (shot on Kodak Charmera), Miyajima, Japan',1440,1080],
+  ['rings','Diffraction','Rings of light from a beam diagnostics camera, MaxIV Lund',1625,1800],
+  ['tokyo-skyscraper', 'Tokyo Station', 'shot on Kodak Charmera', 1440,1080],
+  ['grape-screensaver', 'Screensaver', 'shot on Kodak Charmera', 1440,1080],
+  ['shibuya', 'Shibuya', 'shot on Kodak Charmera', 1440,1080],
+  ['zombie', 'Zombie', 'Halloween at Universal Studios (shot on Kodak Charmera)', 1440,1080]
+];
+const paint=[
+  ['cake','Strawberry cake','Digital painting',1800,1521],
+  ['Untitled_Artwork 2', 'Cherry lips', 'Digital painting'],
+  ['cat-snacks','Snack time','Digital painting',1184,1251],
+  ['sofa','Red phone','Digital illustration',1461,1800],
+  ['wafer','Matcha wafer','Digital painting',999,1095],
+  ['fisheye','Kitchen, fisheye','Digital painting',1350,1800],
+  ['pancakes','Pancakes','Digital painting',574,777],
+  ['heart','Dancing heart','Digital illustration',1161,1040]
+];
+const all=[...paint,...photo];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fig=(it,i)=>`<figure><button data-i="${i}" aria-label="Open ${esc(it[1])}"><img src="img/${esc(it[0])}.jpg" alt="${esc(it[1])}" width="${it[3]}" height="${it[4]}" loading="lazy"></button><figcaption>${esc(it[1])}<span>${esc(it[2])}</span></figcaption></figure>`;
+document.getElementById('w-paint').innerHTML=paint.map((it,i)=>fig(it,i)).join('');
+document.getElementById('w-photo').innerHTML=photo.map((it,i)=>fig(it,i+paint.length)).join('');
+
+const lb=document.getElementById('lb'),im=document.getElementById('lb-img'),cap=document.getElementById('lb-cap');
+let cur=0,last=null;
+const show=i=>{cur=(i+all.length)%all.length;const it=all[cur];im.src='img/'+it[0]+'.jpg';im.alt=it[1];cap.textContent=it[1]+' · '+it[2]};
+const open=i=>{last=document.activeElement;show(i);lb.classList.add('on');document.body.style.overflow='hidden';document.getElementById('lb-x').focus()};
+const close=()=>{lb.classList.remove('on');document.body.style.overflow='';if(last)last.focus()};
+document.addEventListener('click',e=>{const b=e.target.closest('.wall button');if(b)open(+b.dataset.i)});
+document.getElementById('lb-x').onclick=close;
+document.getElementById('lb-pv').onclick=()=>show(cur-1);
+document.getElementById('lb-nx').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+}
+</script>
+</body>
+</html>
